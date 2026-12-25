@@ -1,0 +1,65 @@
+:root{--bg:#f5f3fb;--card:#fff;--ink:#2a1745;--line:#e4def2;--main:#5b3fc4;--bad:#c62f4b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px 20px;background:#2a1b63}
+nav a{color:#fff;text-decoration:none;padding:7px 14px;border-radius:8px}nav a.on{background:var(--main)}nav button{margin-left:auto}
+section{max-width:1150px;margin:auto;padding:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+input,select,textarea,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:inherit}
+button{cursor:pointer}button.main{background:var(--main);color:#fff;border-color:var(--main)}button.bad{color:var(--bad)}button:disabled{opacity:.5}
+.wrap{overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th[data-s]{cursor:pointer}tr[data-id].click{cursor:pointer}tr.click:hover{background:#f0ecfb}
+.low{background:#ffe3e8;color:var(--bad);font-weight:700}.err{color:var(--bad)}
+.stats{display:flex;gap:16px}.stats .card{flex:1}.stats b{display:block;font-size:2rem}
+.login{max-width:340px;margin:12vh auto}.login input,.login button,dialog label>*{width:100%;margin-top:4px}
+dialog{border:0;border-radius:14px;padding:20px;width:min(640px,94vw)}dialog::backdrop{background:#0007}dialog label{display:block;margin-bottom:10px}
+#burger{display:none}
+@media (max-width:640px){
+  #burger{display:block;margin-left:auto;font-size:1.3rem;line-height:1}
+  nav a, nav #out{display:none}
+  nav.open a, nav.open #out{display:block;width:100%;margin:0;text-align:center}
+}
+.ico {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;   /* Apne design ke hisab se adjust karein */
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.ico img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+/* Icon fix - sabse aakhir mein */
+.inp .ico {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 26px !important;
+  height: 26px !important;
+  min-width: 26px !important;
+  max-width: 26px !important;
+  max-height: 26px !important;
+  flex: 0 0 26px !important;
+  overflow: hidden !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  line-height: 0 !important;
+}
+
+.inp .ico img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 26px !important;
+  max-height: 26px !important;
+  object-fit: contain !important;
+  display: block !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+}

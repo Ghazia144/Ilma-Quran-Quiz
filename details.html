@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Ilma Quran Quiz - Your Details</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=7"></head><body>
+<div class="scene t-sunny"><div class="bd"></div>
+<div class="stage"><div class="bg"></div><div class="shade"></div>
+<main class="page">
+  <div class="topbar"><span></span></div>
+  <section class="hero">
+    <img class="char" id="char" alt="">
+    <div class="bubble"><h1 class="title">Assalamu Alaikum!</h1><p class="sub">Tell us a little about you to begin.</p></div>
+  </section>
+  <form id="f" class="card paper" novalidate autocomplete="off">
+    <div class="meter" aria-hidden="true"><i id="meter"></i></div>
+
+    <div class="fld" style="--c1:#ffb347;--c2:#ff7a3d">
+      <label for="name">Your Name</label>
+      <div class="inp">
+        <span class="ico"><img src="assets/images/icon-name.png" width="26" height="26" style="width:26px;height:26px;object-fit:contain;"alt="Name Icon"></span>
+        <input id="name" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Ayesha">
+        <span class="ok">✓</span>
+      </div>
+    </div>
+
+    <div class="fld" style="--c1:#7c83ff;--c2:#a35bff">
+      <label for="state">State</label>
+      <div class="inp">
+        <span class="ico"><img src="assets/images/icon-state.png" width="26" height="26" style="width:26px;height:26px;object-fit:contain;"alt="State Icon"></span>
+        <input id="state" type="text" maxlength="40" placeholder="e.g. California">
+        <span class="ok">✓</span>
+      </div>
+    </div>
+
+    <div class="fld" style="--c1:#ff6fae;--c2:#ff9a62">
+      <label for="age">Age</label>
+      <div class="inp">
+        <span class="ico"><img src="assets/images/icon-age.png" width="26" height="26" style="width:26px;height:26px;object-fit:contain;"alt="Age Icon"></span>
+        <input id="age" type="number" inputmode="numeric" min="5" max="80" placeholder="5 to 80">
+        <span class="ok">✓</span>
+      </div>
+      <p class="hint" id="ageHint"></p>
+    </div>
+
+    <div class="fld" style="--c1:#27c6a0;--c2:#2a8fd6">
+      <label for="course">Course</label>
+      <div class="inp">
+        <span class="ico"><img src="assets/images/icon-course.png" width="26" height="26" style="width:26px;height:26px;object-fit:contain;" alt="Course Icon"></span>
+        <select id="course">
+          <option value="" selected disabled>Choose your course</option>
+        </select>
+        <span class="ok">✓</span>
+      </div>
+    </div>
+
+    <button class="btn" id="next" type="submit" disabled data-sfx="pop">Next</button>
+  </form>
+</main></div></div>
+<script src="js/sounds-config.js?v=7"></script>
+<script src="js/sound.js?v=7"></script>
+<script src="js/characters.js?v=7"></script>
+<script src="js/state.js?v=7"></script>
+<script src="js/fx.js?v=7"></script>
+<script src="js/details.js?v=7"></script>
+</body></html>
