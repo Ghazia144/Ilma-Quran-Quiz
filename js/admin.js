@@ -44,14 +44,22 @@
   app.innerHTML = `<nav>${['dashboard', 'questions', 'scores', 'account'].map(p => `<a href="${p}.html" class="${p === page ? 'on' : ''}">${p[0].toUpperCase() + p.slice(1)}</a>`).join('')}<button id="out">Logout</button></nav><section id="view">Loading…</section>`;
   $('#out').onclick = async () => { await sb.auth.signOut(); location.replace('login.html'); };
 
-    const nav = $('nav'), burger = document.createElement('button');
+     const nav = $('nav'), menu = document.createElement('div'), burger = document.createElement('button');
+  menu.className = 'menu';
+  menu.append(...nav.children);
   burger.id = 'burger';
   burger.type = 'button';
   burger.textContent = '☰';
   burger.setAttribute('aria-label', 'Menu');
-  burger.setAttribute('aria-expanded', 'false');
-  nav.prepend(burger);
-  burger.onclick = () => burger.setAttribute('aria-expanded', nav.classList.toggle('open'));
+  nav.innerHTML = '<div class="brand"><span><img src="../assets/logo.svg" alt="Ilma Quran logo"></span><b>Ilma Quran Quiz Panel</b></div>';
+  nav.append(menu, burger);
+  const toggle = open => {
+    nav.classList.toggle('open', open);
+    burger.textContent = open ? '✕' : '☰';
+    burger.setAttribute('aria-expanded', open);
+  };
+  burger.onclick = () => toggle(!nav.classList.contains('open'));
+  nav.addEventListener('click', e => { if (e.target === nav) toggle(false); });
   
   const view = $('#view');
 
